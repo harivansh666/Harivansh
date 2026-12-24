@@ -11,7 +11,7 @@ export const Subheading = ({
   return (
     <h2
       className={cn(
-        "text-foreground/40 font-mono text-lg tracking-wide uppercase",
+        "text-foreground/40 text-lg tracking-wide font-bold uppercase",
         className,
       )}
     >
